@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Cajita de Ahorro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Simulador de Ahorro y Retiro</h1>
+        <p>Ahorra en tu cajita y retira dinero</p>
+    </header>
+
+    <div class="container">
+        <main>
+            <section class="formulario">
+                <h2>1. Meter Dinero</h2>
+                <p>Haz clic en la cantidad que deseas ingresar.-:</p>
+                
+                <div id="monedas">
+                    <button onclick="guardar(1)">$1</button>
+                    <button onclick="guardar(2)">$2</button>
+                    <button onclick="guardar(5)">$5</button>
+                    <button onclick="guardar(10)">$10</button>
+                    <button onclick="guardar(20)">$20</button>
+                    <button onclick="guardar(50)">$50</button>
+                    <button onclick="guardar(100)">$100</button>
+                    <button onclick="guardar(200)">$200</button>
+                    <button onclick="guardar(500)">$500</button>
+                </div>
+
+                <hr>
+
+                <h2>2. Retirar Dinero</h2>
+                <form id="formSacar">
+                    <label for="txtRetiro">Cantidad a retirar:</label>
+                    <input id="txtRetiro" type="number">
+                    <input type="submit" value="Retirar Dinero">
+                </form>
+            </section>
+
+            <section class="resultado">
+                <h2>Saldo Total: </h2>
+                <h1 id="textoTotal">$ 0</h1>
+                
+                <hr>
+                <h3>Movimientos:</h3>
+                <div id="cajaMovimientos">
+                </div>
+                <br>
+                <button onclick="limpiar()" style="background-color: red;">Retirar todo</button>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Práctica LocalStorage.- EYVL</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
